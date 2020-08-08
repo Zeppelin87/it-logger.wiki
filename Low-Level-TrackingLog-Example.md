@@ -1,2 +1,2 @@
 # NOTE:
-- explain how to correlate an successful `LocationRequest` / `LocationResponse` with a given `SilentPushNotification`
+- explain how to correlate a successful `LocationRequest` / `LocationResponse` with a given `SilentPushNotification`
