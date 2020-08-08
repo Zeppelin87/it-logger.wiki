@@ -30,7 +30,7 @@ public enum TrackingStatus
 
 ---
 
-### Aggregate Location Request/Response Counts
+### Aggregate Location Request/Response Counts. (Also Includes An Aggregate Error Count)
 
 ---
 
