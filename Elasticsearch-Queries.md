@@ -4,7 +4,7 @@
 ---
 
 
-## Basic `Match All` Elasticsearch Query
+### Basic `Match All` Elasticsearch Query
 - MATCH ALL QUERY GOES HERE!
 
 - This match all query, by default, returns a total of 'FILL_IN_NUMBER_OF_RESULTS_RETURNED_VIA_ES_CONSOLE' `TrackingLog`(s).
@@ -14,27 +14,27 @@
 
 ---
 
-## `Get TrackingLog by TrackingId` Elasticsearch Query
+### Get `TrackingLog` by `TrackingId` Elasticsearch Query
 - 
 
 ---
 
-## `Get TrackingLog by TrackingKey` Elasticsearch Query
+### Get `TrackingLog by `TrackingKey` Elasticsearch Query
 - 
 
 ---
 
-## `Query Name` Elasticsearch Query
+### `Query Name` Elasticsearch Query
 - 
 
 ---
 
-## `Query Name` Elasticsearch Query
+### `Query Name` Elasticsearch Query
 - 
 
 ---
 
-## `Query Name` Elasticsearch Query
+### `Query Name` Elasticsearch Query
 - 
 
 ---
