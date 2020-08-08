@@ -32,6 +32,12 @@ public enum TrackingStatus
 
 ### Aggregate Location Request/Response Counts. (Also Includes An Aggregate Error Count)
 
+```csharp
+public int AggregateErrorCount { get; set; }
+public int SuccessfulLocationRequestCount { get; set; }
+public int SuccessfulLocationResponseCount { get; set; }
+public int SuccessfulNonRequestedLocationResponseCount { get; set; }
+```
 ---
 
 ### A List of TrackingEvent(s)
