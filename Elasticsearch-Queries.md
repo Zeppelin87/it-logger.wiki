@@ -50,7 +50,7 @@
 
 ---
 
-### Get All `TrackingLog(s)` with at least `x` aggregate errors.
+### Get All `TrackingLog(s)` with an `AggregateErrorCount` of at least `x`.
 - NOTE: explain how this returns all `TrackingLog(s)` with at least x amount of errors.
 - You query based off of the `TrackingLog.AggregateErrorCount` field.
 
