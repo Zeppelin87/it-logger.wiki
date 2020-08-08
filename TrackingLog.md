@@ -1,6 +1,6 @@
 ## Overview
 - A `TrackingLog` is the parent object.
-- It is made up of the following properties...
+- Its properties can be grouped into the conceptual categories listed below.
 
 ---
 
