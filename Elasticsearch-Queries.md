@@ -31,7 +31,7 @@
 ---
 
 ### Get All `TrackingLog(s)` with a `CreatedOn` DateTime greater than `x`.
-- 
+- NOTE: DateTime is stored in UTC now central time zone. 
 
 ---
 
