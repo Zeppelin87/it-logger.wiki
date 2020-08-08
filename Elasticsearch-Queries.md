@@ -19,7 +19,7 @@
 
 ---
 
-### Get `TrackingLog by `TrackingKey` Elasticsearch Query
+### Get `TrackingLog` by `TrackingKey` Elasticsearch Query
 - 
 
 ---
