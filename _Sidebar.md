@@ -3,4 +3,4 @@
    - [TrackingLog](https://github.com/Zeppelin87/it-logger/wiki/TrackingLog)
    - [TrackingEvent](https://github.com/Zeppelin87/it-logger/wiki/TrackingEvent)
    - [TrackingError](https://github.com/Zeppelin87/it-logger/wiki/TrackingError)
-   - [SilentPushNotifications]()
+   - [SilentPushNotifications](https://github.com/Zeppelin87/it-logger/wiki/SilentPushNotification)
