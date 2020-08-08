@@ -11,5 +11,25 @@
 ---
 
 ```csharp
+public class TrackingError
+{
+    public TrackingErrorType TrackingErrorType { get; set; }
 
+    // The number of times the tracking error has occurred while processing the associated tracking event.
+    public int ErrorCount { get; set; }
+    
+    // An error message such as, 'Failed to send push notifications to a mobile device...'
+    public string Message { get; set; }
+    
+    // This object will be populated when an http request call from the Tracking.Api to a dependency fails.
+    public WebServiceException WebServiceException { get; set; }
+
+    // The source application & method name that the error took place in.
+    public string SourceApp { get; set; }
+    public string MethodName { get; set; }
+    
+    // DateTime(s)
+    public DateTime CreatedOn { get; set; }
+    public DateTime? LastOccurredOn { get; set; }
+}
 ```
