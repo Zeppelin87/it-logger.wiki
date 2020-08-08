@@ -12,7 +12,7 @@
 
 ---
 
-## Elasticsearch Info
+## Elasticsearch
 - See the [Analyzing Elasticsearch Results](https://github.com/Zeppelin87/it-logger/wiki/Analyzing-Elasticsearch-Results) wiki page. 
 - Other useful Elasticsearch info includes:
    - Elastic index: 'Name_here'
