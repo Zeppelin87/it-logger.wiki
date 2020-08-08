@@ -30,12 +30,17 @@
 
 ---
 
-### `Query Name` 
+### Get All `TrackingLog(s)` with at least 1 Successful `LocationRequest`  
 - 
 
 ---
 
-### `Query Name` 
+### Get All `TrackingLog(s)` with at least 1 Successful `LocationResponse`
+- 
+
+---
+
+### Get All `TrackingLog(s)` with at least 1 Successful `NonRequestedLocationResponse`
 - 
 
 ---
