@@ -7,7 +7,7 @@
 - Elasticsearch
    - [Analyzing Results](https://github.com/Zeppelin87/it-logger/wiki/Analyzing-Elasticsearch-Results)
    - [Example - Verbose](https://github.com/Zeppelin87/it-logger/wiki/Verbose-TrackingLog-Example)
-   - [Example- Low Level](https://github.com/Zeppelin87/it-logger/wiki/Low-Level-TrackingLog-Example)
+   - [Example - Low Level](https://github.com/Zeppelin87/it-logger/wiki/Low-Level-TrackingLog-Example)
    - [Elasticsearch Queries](https://github.com/Zeppelin87/it-logger/wiki/Elasticsearch-Queries)
 
 
