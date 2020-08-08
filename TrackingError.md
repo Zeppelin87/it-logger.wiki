@@ -34,3 +34,26 @@ public class TrackingError
     public DateTime? LastOccurredOn { get; set; }
 }
 ```
+
+---
+
+
+```csharp
+public class WebServiceException
+{
+    // The type of WebServiceException that took place.
+    // Currently this only includes (None | UnsuccessfulCallToFirebase).
+    public WebServiceExceptionErrorType WebServiceExceptionErrorType { get; set; }
+    
+    // The HttpStatusCode returned from a dependent service.
+    // Ex: 401, 404, 500...
+    public string HttpStatusCode { get; set; }
+    
+    // The status returned from the dependent service.
+    // Ex: 'BadRequest', 'NotFound', 'InternalServerError'
+    public string Status { get; set; }
+    
+    // A message that describes why the Http Request resulted in an error. 
+    public string Message { get; set; }
+}
+```
