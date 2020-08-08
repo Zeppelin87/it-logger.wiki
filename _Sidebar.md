@@ -1,4 +1,5 @@
 - [Home](https://github.com/Zeppelin87/it-logger/wiki)
+- Object Composition
    - [TrackingLog]()
    - [TrackingEvent]()
    - [TrackingError]()
