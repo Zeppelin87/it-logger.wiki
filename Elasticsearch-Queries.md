@@ -15,7 +15,8 @@
 ---
 
 ### Get `TrackingLog` by `TrackingId`
-- 
+- NOTE: explain how this query returns either 1 or 0 `TrackingLog(s)`
+   - then explain how Get by TrackingKey may return multiple `TrackingLog(s)` below.
 
 ---
 
