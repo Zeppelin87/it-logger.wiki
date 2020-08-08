@@ -13,7 +13,7 @@
 ---
 
 ## Useful Elasticsearch Queries
-- See [Elasticsearch Queries]()
+- See [Elasticsearch Queries](https://github.com/Zeppelin87/it-logger/wiki/Elasticsearch-Queries)
 
 ## Basic Elasticsearch Query
 - MATCH ALL QUERY GOES HERE!
