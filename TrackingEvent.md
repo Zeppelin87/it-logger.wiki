@@ -16,7 +16,7 @@ public class TrackingEvent
     // See 'TrackingEventType(s) above.
     public TrackingEventType TrackingEventType { get; set; }
     
-    // A count of how many times the tracking event succeeded or resulted in an error.
+    // A count of how many times the processing of a tracking event succeeded or resulted in an error.
     public int SuccessCount { get; set; }
     public int ErrorCount { get; set; }
     
