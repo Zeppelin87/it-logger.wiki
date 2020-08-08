@@ -7,8 +7,8 @@
 ---
 
 ## Interpreting The Elasticsearch Data
-- Example: [Verbose Elasticsearch `TrackingLog`](https://github.com/Zeppelin87/it-logger/wiki/Verbose-TrackingLog-Example)
-- Example: [Low level breakdown of an Elasticsearch `TrackingLog`](https://github.com/Zeppelin87/it-logger/wiki/Low-Level-TrackingLog-Example)
+- Example: [Verbose TrackingLog](https://github.com/Zeppelin87/it-logger/wiki/Verbose-TrackingLog-Example)
+- Example: [Low level breakdown of an TrackingLog](https://github.com/Zeppelin87/it-logger/wiki/Low-Level-TrackingLog-Example)
 
 ---
 
