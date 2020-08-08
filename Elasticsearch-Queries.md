@@ -15,13 +15,13 @@
 ---
 
 ### Get `TrackingLog` by `TrackingId`
-- NOTE: explain how this query returns either 1 or 0 `TrackingLog(s)`
+- NOTE: explain how this query returns either 0 or 1 specific `TrackingLog`
    - then explain how Get by TrackingKey may return multiple `TrackingLog(s)` below.
 
 ---
 
 ### Get `TrackingLog` by `TrackingKey`
-- 
+- NOTE: explain how Get by TrackingKey may return multiple `TrackingLog(s)`.
 
 ---
 
