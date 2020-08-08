@@ -4,4 +4,4 @@
    - [TrackingEvent](https://github.com/Zeppelin87/it-logger/wiki/TrackingEvent)
    - [TrackingError](https://github.com/Zeppelin87/it-logger/wiki/TrackingError)
    - [SilentPushNotifications](https://github.com/Zeppelin87/it-logger/wiki/SilentPushNotification)
-- [Analyzing Elasticsearch Results]()
+- [Analyzing Elasticsearch](https://github.com/Zeppelin87/it-logger/wiki/Analyzing-Elasticsearch-Results)
