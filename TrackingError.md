@@ -22,6 +22,7 @@ public class TrackingError
     public string Message { get; set; }
     
     // This will be populated when an HTTP Request, from the Tracking.Api to a dependent service, results in an error.
+    // See 'WebServiceException' below.
     public WebServiceException WebServiceException { get; set; }
 
     // The source application & method name that the error took place in.
