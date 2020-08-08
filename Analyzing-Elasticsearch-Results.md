@@ -15,15 +15,5 @@
 ## Useful Elasticsearch Queries
 - See [Elasticsearch Queries](https://github.com/Zeppelin87/it-logger/wiki/Elasticsearch-Queries)
 
-## Basic Elasticsearch Query
-- MATCH ALL QUERY GOES HERE!
-
-- This match all query, by default, returns a total of 'FILL_IN_NUMBER_OF_RESULTS_RETURNED_VIA_ES_CONSOLE' `TrackingLog`(s).
-- It also includes the following useful high level elastic index metrics listed below.
-
--JSON REPRESENTATION OF THE HIGH LEVEL TOTAL TRACKINGLOG COUNT ETC
-
----
-
 
 
