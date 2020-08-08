@@ -6,6 +6,12 @@
 
 ---
 
+## Interpreting The Elasticsearch Data
+- [Verbose Elasticsearch `TrackingLog`](https://github.com/Zeppelin87/it-logger/wiki/Verbose-TrackingLog-Example)
+- [Low level breakdown of an Elasticsearch `TrackingLog`](https://github.com/Zeppelin87/it-logger/wiki/Low-Level-TrackingLog-Example)
+
+---
+
 ## Basic Elasticsearch Query
 - MATCH ALL QUERY GOES HERE!
 
@@ -15,10 +21,6 @@
 -JSON REPRESENTATION OF THE HIGH LEVEL TOTAL TRACKINGLOG COUNT ETC
 
 ---
-
-## TrackingLog Examples
-- [Verbose Elasticsearch `TrackingLog`](https://github.com/Zeppelin87/it-logger/wiki/Verbose-TrackingLog-Example)
-- [Low level breakdown of an Elasticsearch `TrackingLog`](https://github.com/Zeppelin87/it-logger/wiki/Low-Level-TrackingLog-Example)
 
 
 
