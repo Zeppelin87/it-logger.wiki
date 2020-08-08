@@ -1,4 +1,5 @@
 ## How To Run Elasticsearch Queries in Kibana
+- NAVIGATE TO LINK & USE OF 'DEV TOOL -> CONSOLE FOR EXECUTING QUERIES'
 
 ---
 
