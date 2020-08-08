@@ -14,7 +14,7 @@
 
 ## Elasticsearch Info
 - See the [Analyzing Elasticsearch Results](https://github.com/Zeppelin87/it-logger/wiki/Analyzing-Elasticsearch-Results) wiki page. 
-- Other useful info includes:
+- Other useful Elasticsearch info includes:
    - Elastic index: 'Name_here'
    - [Dev Kibana Link:]() http//www.hard-coded-string-to-link-here-as-well
    - [Prod Kibana Link:]() http//www.hard-coded-string-to-link-here-as-well 
