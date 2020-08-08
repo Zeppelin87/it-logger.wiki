@@ -10,34 +10,33 @@
     - ResolveTracking = 7
 
 ```csharp
-public class TrackingLog
+public class TrackingEvent
 {
-    // Elasticsearch Id.
-    public string Id { get; set; }
-
-    // SQL Primary Key Identifiers.
-    public int TrackingId { get; set; }
-    public int UserId { get; set; }
-    public string TrackingKey { get; set; }
-    public string LoadNumber { get; set; }
-    public string BookSequenceNumber { get; set; }
-
-    // An enum denoting the current tracking status of a load (Unknown | Active | Inactive | Resolved).
-    public TrackingStatus TrackingStatus { get; set; }
+    // An enum that denotes the type of tracking event.
+    // See 'TrackingEventType(s) above.
+    public TrackingEventType TrackingEventType { get; set; }
     
-    // Aggregate location request / response counts.
-    public int SuccessfulLocationRequestCount { get; set; }
-    public int SuccessfulLocationResponseCount { get; set; }
-    public int SuccessfulNonRequestedLocationResponseCount { get; set; }
+    // A count of how many times the tracking event succeeded or resulted in an error.
+    public int SuccessCount { get; set; }
+    public int ErrorCount { get; set; }
     
-    // An aggregate count of all errors that have taken place while tracking a load.
-    public int AggregateErrorCount { get; set; }
-
-    // A list of all tracking related events that have taken place.
-    public IList<TrackingEvent> TrackingEvents { get; set; }
-
-    // A list of all silent push notifications, to mobile devices, that have been sent as location requests. 
-    public IList<SilentPushNotification> SilentPushNotifications { get; set; }
+    // A message such as, 'Successfully sent location request to a mobile device...'
+    public string Message { get; set; }
+    
+    // The source application & method name that the event took place in.
+    public string SourceApp { get; set; }
+    public string MethodName { get; set; }
+    
+    // Populated for LocationResponse equality checks.
+    public int? UserInstallationId { get; set; }
+    public string ApplicationName { get; set; }
+    
+    // DateTime(s).
+    public DateTime InitiallyOccurredOn { get; set; }
+    public DateTime? LastUpdatedOn { get; set; }
+    
+    // A list errors that occurred while processing the given tracking event.
+    public IList<TrackingError> Errors { get; set; }
 }
 ```
 
