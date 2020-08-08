@@ -17,7 +17,7 @@
 ---
 
 ## TrackingLog Examples
-- [Verbose Elasticsearch `TrackingLog`]()
+- [Verbose Elasticsearch `TrackingLog`](https://github.com/Zeppelin87/it-logger/wiki/Verbose-TrackingLog-Example)
 - [Low level breakdown of an Elasticsearch `TrackingLog`]()
 
 
