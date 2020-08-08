@@ -6,3 +6,5 @@
    - [SilentPushNotifications](https://github.com/Zeppelin87/it-logger/wiki/SilentPushNotification)
 - Elasticsearch Info
    - [Analyzing Results](https://github.com/Zeppelin87/it-logger/wiki/Analyzing-Elasticsearch-Results)
+   - [Verbose Example]()
+   - [Low Level Example]()
