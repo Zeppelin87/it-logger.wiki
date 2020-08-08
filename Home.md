@@ -5,7 +5,7 @@
 ---
 
 ## Object Composition
-- [TrackingLog]()
+- [TrackingLog](https://github.com/Zeppelin87/it-logger/wiki/TrackingLog)
 - [TrackingEvent]()
 - [TrackingError]()
 - [SilentPushNotifications]()
