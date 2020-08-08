@@ -1,4 +1,4 @@
-- [Home]()
+- [Home](https://github.com/Zeppelin87/it-logger/wiki)
    - [TrackingLog]()
    - [TrackingEvent]()
    - [TrackingError]()
