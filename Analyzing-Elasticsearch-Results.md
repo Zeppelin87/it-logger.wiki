@@ -12,6 +12,9 @@
 
 ---
 
+## Useful Elasticsearch Queries
+- See [Elasticsearch Queries]()
+
 ## Basic Elasticsearch Query
 - MATCH ALL QUERY GOES HERE!
 
