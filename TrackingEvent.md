@@ -27,7 +27,7 @@ public class TrackingEvent
     public string SourceApp { get; set; }
     public string MethodName { get; set; }
     
-    // Populated for LocationResponse equality checks.
+    // Used for LocationResponse equality checks.
     public int? UserInstallationId { get; set; }
     public string ApplicationName { get; set; }
     
