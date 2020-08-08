@@ -18,7 +18,7 @@ public class TrackingError
     // The number of times the tracking error has occurred while processing the associated tracking event.
     public int ErrorCount { get; set; }
     
-    // An error message such as, 'Failed to send push notifications to a mobile device...'
+    // An error message such as, 'Failed to send silent push notifications to a mobile device...'
     public string Message { get; set; }
     
     // This object will be populated when an http request call from the Tracking.Api to a dependency fails.
