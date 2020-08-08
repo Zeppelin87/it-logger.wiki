@@ -2,5 +2,17 @@
 - Each `TrackingLog` is published to the ESB & then indexed (written to) an elastic index.
    - Elastic index: 'Name_here'
    - [Dev Kibana Link:]() http//www.hard-coded-string-to-link-here-as-well
-   - [Prod Kibana Link:]() http//www.hard-coded-string-to-link-here-as-well 
+   - [Prod Kibana Link:]() http//www.hard-coded-string-to-link-here-as-well
+
+---
+
+## Basic Elasticsearch Query
+- MATCH ALL QUERY GOES HERE!
+
+- This match all query, by default, returns a total of 'FILL_IN_NUMBER_OF_RESULTS_RETURNED_VIA_ES_CONSOLE' `TrackingLog`(s).
+- It also includes useful higher level metrics listed below.
+
+-JSON REPRESENTATION OF THE HIGH LEVEL TOTAL TRACKINGLOG COUNT ETC
+
+
 
