@@ -13,4 +13,4 @@
 ---
 
 ## Analyzing Elasticsearch Results
-- See the [Analyzing Elasticsearch Results]() wiki page. 
+- See the [Analyzing Elasticsearch Results](https://github.com/Zeppelin87/it-logger/wiki/Analyzing-Elasticsearch-Results) wiki page. 
