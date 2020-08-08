@@ -21,7 +21,7 @@ public class TrackingError
     // An error message such as, 'Failed to send silent push notifications to a mobile device...'
     public string Message { get; set; }
     
-    // This object will be populated when an HTTP Request, from the Tracking.Api to a dependent service, results in an error.
+    // This will be populated when an HTTP Request, from the Tracking.Api to a dependent service, results in an error.
     public WebServiceException WebServiceException { get; set; }
 
     // The source application & method name that the error took place in.
