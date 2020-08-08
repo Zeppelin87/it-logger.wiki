@@ -10,7 +10,7 @@ public class TrackingLog
     // Elasticsearch Id.
     public string Id { get; set; }
 
-    // SQL Primary Key Identifiers/
+    // SQL Primary Key Identifiers.
     public int TrackingId { get; set; }
     public int UserId { get; set; }
     public string TrackingKey { get; set; }
