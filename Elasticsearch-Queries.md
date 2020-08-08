@@ -25,7 +25,7 @@
 ---
 
 ### Get All `Loads` With `Active` Tracking
-- 
+- NOTE: explain how this same query can be used for (Active | Inactive | Resolved) trackings. 
 
 ---
 
