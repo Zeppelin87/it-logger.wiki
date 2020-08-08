@@ -1,5 +1,5 @@
 ## Overview
-- Anywhere between 0 and 5 `SilentPushNotification`(s) are sent to the google firebase service for each `LocationRequest - TrackingEvent` that is processed.
+- Anywhere between 0 and 5 `SilentPushNotification`(s) are sent to the google firebase service every time a `LocationRequest - TrackingEvent` is processed.
 
 --- 
 
