@@ -13,3 +13,31 @@
 -JSON REPRESENTATION OF THE HIGH LEVEL TOTAL TRACKINGLOG COUNT ETC
 
 ---
+
+## `Get TrackingLog by TrackingId` Elasticsearch Query
+- 
+
+---
+
+## `Get TrackingLog by TrackingKey` Elasticsearch Query
+- 
+
+---
+
+## `Query Name` Elasticsearch Query
+- 
+
+---
+
+## `Query Name` Elasticsearch Query
+- 
+
+---
+
+## `Query Name` Elasticsearch Query
+- 
+
+---
+
+
+
