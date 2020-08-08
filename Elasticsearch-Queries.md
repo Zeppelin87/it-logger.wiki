@@ -30,6 +30,11 @@
 
 ---
 
+### Get All `TrackingLog(s)` with a `CreatedOn` DateTime greater than `x`.
+- 
+
+---
+
 ### Get All `TrackingLog(s)` with at least 1 Successful `LocationRequest`  
 - 
 
@@ -45,8 +50,9 @@
 
 ---
 
-### Get All `TrackingLog(s)` with a `CreatedOn` DateTime greater than `x`.
-- 
+### Get All `TrackingLog(s)` with at least `n` aggregate errors.
+- NOTE: explain how this returns all `TrackingLog(s)` with at least x amount of errors.
+- You query based off of the `TrackingLog.AggregateErrorCount` field.
 
 ---
 
