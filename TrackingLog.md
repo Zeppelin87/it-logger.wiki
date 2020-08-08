@@ -28,7 +28,7 @@ public class TrackingLog
     // An aggregate count of all errors that have taken place while tracking a load.
     public int AggregateErrorCount { get; set; }
 
-    // A list of tracking specific events that have taken place.
+    // A list of all tracking related events that have taken place.
     public IList<TrackingEvent> TrackingEvents { get; set; }
 
     // A list of all silent push notifications, to mobile devices, that have been sent as location requests. 
