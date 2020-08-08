@@ -45,7 +45,7 @@
 
 ---
 
-### Get All `TrackingLog(s)` with a `CreatedOn` datetime greater than `x`.
+### Get All `TrackingLog(s)` with a `CreatedOn` DateTime greater than `x`.
 - 
 
 ---
