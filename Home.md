@@ -1,4 +1,4 @@
-## TrackingLog in its simplest form
+## A Simple TrackingLog Example
 - The `_source` property contains the actual TrackingLog.
 - A `TrackingLog` is the representation of all `TrackingEvents`, `TrackingErrors` & `SilentPushNotificaitons` that occur while processing a `Tracking` object on a load. 
 - In this example `TrackingEvents` & `SilentPushNotificaitons` are null, which will be a rare occurrence in prod.
