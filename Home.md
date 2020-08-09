@@ -1,6 +1,7 @@
-## Simple TrackingLog
+## TrackingLog in its simplest form
 - The `_source` property contains the actual TrackingLog.
-- `trackingEvents`, `silentPushNotifications` & `trackingErrors` will be added to the `TrackingLog` throughout the `Tracking` object's life cycle.
+- A `TrackingLog` is the representation of all `TrackingEvents`, `TrackingErrors` & `SilentPushNotificaitons` that occur while processing a `Tracking` object on a load. 
+- In this example `TrackingEvents` & `SilentPushNotificaitons` are null, which will be a rare occurrence in prod.
 
 ```
 {
