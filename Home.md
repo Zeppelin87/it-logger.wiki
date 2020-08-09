@@ -35,10 +35,11 @@
    - TrackingEventType = 1 = Create Tracking
    - TrackingEventType = 2 = ActivateInactiveTracking
    - TrackingEventType = 7 = ResolveTracking
-- The first event shows that a `Tracking` object was created on a load in an inactive state.
+- 1st event shows that a `Tracking` object was created on a load in an inactive state.
    - The `message` field shows that consent is still required before the load can be tracked.
-- The second event shows that the inactive `Tracking` object was changed to an active state.
-- The 3rd and final event shows that the `Tracking` object was resolved.
+- 2nd event shows that the inactive `Tracking` object was updated to an active state.
+- 3rd and final event shows that the `Tracking` object was resolved.
+   - Note that the `trackingStatus` property on the parent `TrackingLog` is set to 4, which equals `Resolved`.
  
 ```javascript
 {
