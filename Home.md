@@ -1,4 +1,4 @@
-## TrackingLog Without Events or SilentPushNotifications
+## Simple TrackingLog
 - The `_source` property contains the actual TrackingLog.
 - `trackingEvents`, `silentPushNotifications` & `trackingErrors` will be added to the `TrackingLog` throughout the `Tracking` object's life cycle.
 
